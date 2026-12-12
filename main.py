@@ -23,7 +23,7 @@ UMBRALES_DB = {
     "Rachiplusia nu": {"amarillo": 6, "rojo": 12},
     "Helicoverpa gelotopoeon": {"amarillo": 5, "rojo": 15},
     "Dalbulus maidis": {"amarillo": 3, "rojo": 10},
-    "Spodoptera Frugiperda": {"amarillo": 2, "rojo": 5},
+    "Spodoptera frugiperda": {"amarillo": 2, "rojo": 5},
 }
 
 
